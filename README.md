@@ -110,7 +110,7 @@ licenses:
 > limitations under the License.
 > ```
 
-See the enclosed file [LICENSE-Apache](https://github.com/johnstonskj/rust-flat-error/blob/main/LICENSE-Apache).
+See the enclosed file [LICENSE-Apache](./LICENSE-Apache).
 
 ### MIT
 
@@ -135,7 +135,7 @@ See the enclosed file [LICENSE-Apache](https://github.com/johnstonskj/rust-flat-
 > SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 > ```
 
-See the enclosed file [LICENSE-MIT](https://github.com/johnstonskj/rust-flat-error/blob/main/LICENSE-MIT).
+See the enclosed file [LICENSE-MIT](./LICENSE-MIT).
 
 ### Contributions
 
@@ -145,7 +145,6 @@ be dual licensed as above, without any additional terms or conditions.
 
 For information on contributing to this project, see the following.
 
-1. Project [Code of Conduct](https://github.com/johnstonskj/rust-flat-error/blob/main/CODE_OF_CONDUCT.md).
-1. Project [Contribution Guidelines](https://github.com/johnstonskj/rust-flat-error/blob/main/CONTRIBUTING.md).
-1. Project [TODO Items](<https://github.com/johnstonskj/rust-flat-error/issues>) in Issues.
-1. Repository [Change Log](https://github.com/johnstonskj/rust-flat-error/blob/main/CHANGELOG.md).
+1. Project [Code of Conduct](./CODE_OF_CONDUCT.md).
+1. Project [Contribution Guidelines](./CONTRIBUTING.md).
+1. Repository [Change Log](./CHANGELOG.md).
