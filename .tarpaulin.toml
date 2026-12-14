@@ -10,3 +10,7 @@ all-features = true
 [no_std]
 no-default-features = true
 features = "alloc"
+
+# Output Files: Cobertura for machines, HTML for humans.
+[report]
+out = ["Html", "Xml"]
